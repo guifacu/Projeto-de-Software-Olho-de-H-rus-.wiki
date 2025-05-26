@@ -172,11 +172,11 @@ Funcionar nos principais navegadores e dispositivos modernos.
 ---
 
 ### Diagrama de Negócio
-
-![Diagrama de Negócio](Diagrama-de-Negócio.png)
+![Diagrama-de-Negócio](https://github.com/user-attachments/assets/d9dc475d-3787-4583-9284-022b154e34cf)
 
 ---
 
 ### Diagrama de Atividade
+![Diagrama-de-Atividade](https://github.com/user-attachments/assets/30daeec6-74b4-46aa-9046-760e8e8d14f6)
 
-![Diagrama de Atividade](Diagrama-de-Atividade.png)
+
