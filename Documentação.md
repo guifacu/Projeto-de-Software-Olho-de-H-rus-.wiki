@@ -174,6 +174,20 @@ Funcionar nos principais navegadores e dispositivos modernos.
 ### Diagrama de Negócio
 ![Diagrama-de-Negócio](https://github.com/user-attachments/assets/d9dc475d-3787-4583-9284-022b154e34cf)
 
+### Contribuir anonimamente para a vigilância da cidade
+O usuário pode fornecer informações relevantes sobre situações suspeitas ou atividades criminosas de forma anônima, ajudando na vigilância e monitoramento da cidade sem se expor.
+
+### Relatar situação de crime na comunidade
+Permite que o usuário envie relatos detalhados sobre crimes que presenciou ou dos quais foi vítima em sua comunidade, informando local, horário, tipo de crime, entre outros dados úteis.
+
+### Acompanhar a evolução da segurança no bairro
+O usuário pode acessar dados e gráficos que mostram como a segurança tem evoluído em seu bairro ao longo do tempo, como aumento ou diminuição de ocorrências, permitindo um acompanhamento contínuo.
+
+### Tomar decisões para própria segurança
+Com base nas informações fornecidas pelo sistema (áreas perigosas, histórico de crimes, tendências), o usuário pode tomar decisões mais seguras no dia a dia, como evitar certos trajetos ou horários.
+
+### Consultar áreas com maior risco de criminalidade
+O sistema oferece um mapeamento de zonas com maior incidência de crimes, possibilitando ao usuário planejar rotas mais seguras e estar mais atento em determinadas regiões.
 ---
 
 ### Diagrama de Atividade
