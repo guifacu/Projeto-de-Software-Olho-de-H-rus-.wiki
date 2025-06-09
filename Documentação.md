@@ -199,4 +199,41 @@ O sistema oferece um mapeamento de zonas com maior incidência de crimes, possib
 ### Diagrama de Atividade
 ![Diagrama-de-Atividade](https://github.com/user-attachments/assets/30daeec6-74b4-46aa-9046-760e8e8d14f6)
 
+### 1. Cidadão presencia ou toma conhecimento de uma ocorrência
+
+O fluxo se inicia quando o cidadão testemunha ou fica sabendo de um acontecimento suspeito ou criminoso.
+
+### 2. Decide denunciar a ocorrência
+
+O cidadão opta por tomar uma ação e relatar o fato.
+
+### 3. Relatar anonimamente ou com identificação
+
+O sistema oferece duas possibilidades: denunciar de forma anônima ou identificada.
+
+### 4. Relatar anonimamente ou Relatar com identificação
+
+O cidadão segue um dos caminhos com base em sua decisão.
+
+### 5. Preencher dados da ocorrência
+
+Independente da forma escolhida, o próximo passo é preencher as informações relevantes sobre o ocorrido (local, tipo de crime, horário, etc.).
+
+### 6. Comunidade é informada da denúncia
+
+Assim que a denúncia é registrada, a comunidade é notificada sobre o ocorrido.
+
+### 7. Visualizam onde aconteceu a ocorrência no mapa
+
+A ocorrência é geolocalizada e exibida visualmente em um mapa para os moradores.
+
+### 8. Analisam área de risco
+
+Os moradores interpretam as informações, observando se o local apresenta risco recorrente ou se é uma nova área de alerta.
+
+### 9. Moradores decidem medidas de segurança com base nas denúncias
+
+Com os dados analisados, a comunidade pode tomar atitudes para proteger-se, como evitar certas rotas, formar grupos de vigilância ou solicitar ações do poder público.
+
+
 
