@@ -176,23 +176,23 @@ Funcionar nos principais navegadores e dispositivos modernos.
 
 ### 1. Contribuir anonimamente para a vigilância da cidade
 
-O usuário pode fornecer informações relevantes sobre situações suspeitas ou atividades criminosas de forma anônima, ajudando na vigilância e monitoramento da cidade sem se expor.
+O cidadão pode fornecer informações relevantes para outras pessoas sobre situações suspeitas ou atividades criminosas de forma anônima ou identificada, ajudando na vigilância e monitoramento da cidade.
 
 ### 2. Relatar situação de crime na comunidade
 
-Permite que o usuário envie relatos detalhados sobre crimes que presenciou ou dos quais foi vítima em sua comunidade, informando local, horário, tipo de crime, entre outros dados úteis.
+O cidadão pode fazer relatos detalhados sobre crimes que presenciou ou dos quais foi vítima em sua comunidade, informando local, horário, tipo de crime, entre outros dados úteis.
 
 ### 3. Acompanhar a evolução da segurança no bairro
 
-O usuário pode acessar dados e gráficos que mostram como a segurança tem evoluído em seu bairro ao longo do tempo, como aumento ou diminuição de ocorrências, permitindo um acompanhamento contínuo.
+O cidadão pode procurar informações que mostram como a segurança tem evoluído em seu bairro ao longo do tempo, como aumento ou diminuição de ocorrências, permitindo um acompanhamento contínuo.
 
 ### 4. Tomar decisões para própria segurança
 
-Com base nas informações fornecidas pelo sistema (áreas perigosas, histórico de crimes, tendências), o usuário pode tomar decisões mais seguras no dia a dia, como evitar certos trajetos ou horários.
+Com base nas informações encontradas (áreas perigosas, histórico de crimes, tendências), o cidadão pode tomar decisões mais seguras no dia a dia, como evitar certos trajetos ou horários.
 
 ### 5. Consultar áreas com maior risco de criminalidade
 
-O sistema oferece um mapeamento de zonas com maior incidência de crimes, possibilitando ao usuário planejar rotas mais seguras e estar mais atento em determinadas regiões.
+O cidadão busca informações sobre zonas com maior incidência de crimes, possibilitando a pessoa planejar rotas mais seguras e estar mais atento em determinadas regiões.
 
 ---
 
