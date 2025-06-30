@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/ff5056f2-fd76-453b-8329-7e75993ba7db)
+![image](https://github.com/user-attachments/assets/56aa0ab4-f159-4921-a067-0509eeab5b5c)
 
 # Visão Geral das Classes
 
