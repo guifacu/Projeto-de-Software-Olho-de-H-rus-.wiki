@@ -1,4 +1,4 @@
-<img width="1171" height="645" alt="Diagrama" src="https://github.com/user-attachments/assets/7bb9b615-c927-4b67-a805-5380224a6146" />
+<img width="927" height="611" alt="image" src="https://github.com/user-attachments/assets/131d2bcf-ac04-4481-9a4a-ca7287296bb4" />
 
 ### **Classe: `Usuario`**
 
